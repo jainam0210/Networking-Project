@@ -1,5 +1,3 @@
-//############## LLM Generated Code Begins ##############
-
 #ifndef SHAM_H
 #define SHAM_H
 
@@ -26,4 +24,3 @@ struct sham_packet {
 };
 
 #endif // SHAM_H
-//############## LLM Generated Code Ends ##############
